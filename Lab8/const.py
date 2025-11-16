@@ -1,0 +1,5 @@
+BASE_URL = "http://shop2.qatl.ru/shop"
+ADD_PRODUCT_URL = f"{BASE_URL}/api/addproduct"
+EDIT_PRODUCT_URL = f"{BASE_URL}/api/editproduct"
+DELETE_PRODUCT_URL = f"{BASE_URL}/api/deleteproduct"
+GET_PRODUCTS_URL = f"{BASE_URL}/api/products"
