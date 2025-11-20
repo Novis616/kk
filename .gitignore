@@ -1,0 +1,7 @@
+node_modules
+*.pyc
+__pycache__/
+.vscode
+.env
+.DS_Store
+reports/
